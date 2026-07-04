@@ -1,0 +1,27 @@
+{
+  "name": "reference-equivalent-weekly-cap-from-billing-ledger",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A rate limit whose currency is a query-time SQL aggregation over the same idempotent metered-usage table that bills the customer — one tamper-consistent source for limit, invoice, and meter.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/reference-equivalent-weekly-cap-from-billing-ledger",
+  "keywords": [
+    "rate limiting",
+    "usage metering",
+    "billing ledger",
+    "token normalization",
+    "idempotent debit",
+    "single source of truth",
+    "large language models",
+    "SQL aggregation"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

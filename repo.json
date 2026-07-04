@@ -1,0 +1,14 @@
+{
+  "name": "reference-equivalent-weekly-cap-from-billing-ledger",
+  "description": "A rate limit whose currency is a query-time SQL aggregation over the same idempotent metered-usage table that bills the customer — one tamper-consistent source for limit, invoice, and meter.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "rate-limiting",
+    "billing",
+    "llm-infrastructure",
+    "agpl"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

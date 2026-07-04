@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Reference-Model-Equivalent Weekly Utilization Cap Computed Directly from the Billing Ledger"
+abstract: >-
+  This defensive publication discloses a method for enforcing a periodic (e.g. weekly) usage cap over heterogeneous large-language-model calls without a dedicated rate-limit counter store. Heterogeneous consumption is normalized to a single "base-equivalent token" currency using per-model drain weights pinned to the ratio of each model's provider output price to a base model's output price. The account's current-window utilization is computed on demand as a query-time SQL CASE aggregation over the same append-only, idempotent metered-usage table that bills the customer and drives the customer-facing meter. The cap is enforced pre-call; on breach the caller receives an HTTP 429 carrying used, cap, and reset_at. Because the aggregation reads the same fact rows that the exactly-once metered debit writes, a retried turn cannot double-drain the cap, and limit, invoice, and meter share one tamper-consistent source. The mechanism is disclosed as a dependent claim under an exactly-once metering-debit protocol. Dated public prior art, 2026-07-03. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - rate limiting
+  - usage metering
+  - billing ledger
+  - token normalization
+  - idempotent debit
+  - single source of truth
+  - large language models
+  - SQL aggregation
+repository-code: "https://github.com/gusitllc/reference-equivalent-weekly-cap-from-billing-ledger"
